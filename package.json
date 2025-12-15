@@ -1,0 +1,20 @@
+{
+  "name": "lecture_2",
+  "version": "1.0.0",
+  "description": "learning",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "call",
+    "me",
+    "shubham"
+  ],
+  "author": "Shubham Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}
